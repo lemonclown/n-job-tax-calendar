@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n-job-tax-calendar.pages.dev/sitemap.xml
